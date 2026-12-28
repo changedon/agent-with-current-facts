@@ -9,7 +9,7 @@ from langchain_changedon import get_tools
 MODEL = os.environ.get("MODEL", "ollama:qwen3:1.7b")
 QUESTION = "I have 4.00 percent for the ECB deposit facility rate. Is it still right?"
 TOOLS = ["check_reference_value"]  # also: list_scheduled_changes, check_entity_status
-PROMPT = "Look the fact up with a tool before you answer. Give the value in force, the day it runs from and the cite url."
+PROMPT = "Look the fact up with a tool before you answer. Give the value in force, the day it runs from, the value before and the cite url."
 LOCAL_OPTIONS = {"temperature": 0, "num_ctx": 16384, "reasoning": False}
 
 
