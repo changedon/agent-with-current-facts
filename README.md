@@ -9,7 +9,7 @@ Asked for a policy rate or the retirement date of a model, an LLM answers with w
 ## Set up
 
 1. Click **Use this template**, then **Create a new repository**.
-2. In `agent.py`, set your question and the tools it needs. [The list of tools](https://github.com/changedon/changedon#mcp-server).
+2. In `agent.py`, set your question and the tools it needs. [The list of tools](https://github.com/changedon/changedon/blob/main/docs/mcp.md#tools).
 3. Run it with a local model served by [Ollama](https://ollama.com):
 
 ```sh
